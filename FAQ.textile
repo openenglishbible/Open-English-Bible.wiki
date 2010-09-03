@@ -1,6 +1,6 @@
 *What is this?*
 
-This is website for the new English translation of the Bible, the “Open English Bible”.
+This is the development wiki for the new English translation of the Bible, the “Open English Bible”.
 
 *Why another translation?*
 
