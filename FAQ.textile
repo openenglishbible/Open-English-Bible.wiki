@@ -16,7 +16,7 @@ This generation have a greater ability to confirm the accuracy of their bible tr
 
 *Why not just use the World English Bible?*
 
-The [World English Bible (WEB)](http://ebible.org) is an impressive achievement, and of great importance.  However its language, based as it is on the ASV, remains bound to the Tyndale tradition.  As a free counterpart to the NRSV and ESV it is invaluable; however there is still a need for a free bible as a counterpart to the NEB/REB and TNIV/NIV translations. As well, the World English BIble is based upon the Byzantine Majority Text, and the OEB is based on the heavily Alexandrian focused text of Wescott & Hort. 
+The "World English Bible (WEB)":http://ebible.org is an impressive achievement, and of great importance.  However its language, based as it is on the ASV, remains bound to the Tyndale tradition.  As a free counterpart to the NRSV and ESV it is invaluable; however there is still a need for a free bible as a counterpart to the NEB/REB and TNIV/NIV translations. As well, the World English BIble is based upon the Byzantine Majority Text, and the OEB is based on the heavily Alexandrian focused text of Wescott & Hort. 
 
 *What English language texts is the OEB based on?*
 
@@ -24,7 +24,7 @@ The New Testament of the OEB is being formed on the base of the “Twentieth Cen
 
 *Why the Twentieth Century New Testament?*
 
-The TCNT was one of the earliest 20th century attempts at a translation in clear modern language aimed at the ordinary reader and based on a modern textual base (ie Westcott and Hort).  Predating the mid-20th century translations such as the New English Bible and even Moffatt’s groundbreaking attempt, it is out of copyright worldwide.  The TCNT also has a particular resonance with the open source and free content communities of today - it was created by a loose collaboration of volunteers rather than a top-down hierachy.  A [worthwhile article on the making of the TCNT](http://books.google.com.au/books?id=2okeAAAAIAAJ&printsec=frontcover&source=gbs_navlinks_s#v=onepage&q=&f=false) can be found on Google Books.  Given the requirements of (a) modern language and (b) public domain status the TCNT was the best contender.
+The TCNT was one of the earliest 20th century attempts at a translation in clear modern language aimed at the ordinary reader and based on a modern textual base (ie Westcott and Hort).  Predating the mid-20th century translations such as the New English Bible and even Moffatt’s groundbreaking attempt, it is out of copyright worldwide.  The TCNT also has a particular resonance with the open source and free content communities of today - it was created by a loose collaboration of volunteers rather than a top-down hierachy.  A "worthwhile article on the making of the TCNT":http://books.google.com.au/books?id=2okeAAAAIAAJ&printsec=frontcover&source=gbs_navlinks_s#v=onepage&q=&f=false can be found on Google Books.  Given the requirements of (a) modern language and (b) public domain status the TCNT was the best contender.
 
 *How will the Twentieth Century New Testament be edited?*
 
@@ -37,15 +37,15 @@ This editing will be moderate, aiming for a scholarly defensible mainstream tran
 
 *How do I know the OEB is accurate and unbiased?*
 
-Although all translators have opinions on the truth and meaning of the ancient documents which form the Bible, the intent of this revision of the TCNT is not to push any particular theological line but to provide a freely usable translation of an Alexandrian text-type based critical text in modern English. The [GitHub account]() for the OEB contains the original text of the Twentieth Century New Testament in [USFM](http://ubs-icap.org/usfm), (which can be checked against [the pdf of the published edition on Archive.org](http://www.archive.org/details/twentiethcentury00newyiala)); it also contains a list of all of the changes made to that text.  As can be seen from the article on the making of the TCNT mentioned above, the TCNT itself was the product of a wide range of translators of differing backgrounds and was not itself intended to push a particular theological point of view.
+Although all translators have opinions on the truth and meaning of the ancient documents which form the Bible, the intent of this revision of the TCNT is not to push any particular theological line but to provide a freely usable translation of an Alexandrian text-type based critical text in modern English. The GitHub account for the OEB contains the original text of the Twentieth Century New Testament in "USFM":http://ubs-icap.org/usfm, (which can be checked against "the pdf of the published edition on Archive.org":http://www.archive.org/details/twentiethcentury00newyiala ); it also contains a list of all of the changes made to that text.  As can be seen from the article on the making of the TCNT mentioned above, the TCNT itself was the product of a wide range of translators of differing backgrounds and was not itself intended to push a particular theological point of view.
 
 *What is the underlying textual basis for the OEB?*
 
-The TCNT was based on the Westcott & Hort critical text and the OEB will not change that - it will remain based on W&H and will not be conformed to the Majority Text or NA27. Since the [NA27 is subject to a claim of copyright](http://groups.google.com/group/open-scriptures/browse_thread/thread/f57701ff851ae905), W&H remains the best available (ie public domain) text.
+The TCNT was based on the Westcott & Hort critical text and the OEB will not change that - it will remain based on W&H and will not be conformed to the Majority Text or NA27. Since the "NA27 is subject to a claim of copyright":http://groups.google.com/group/open-scriptures/browse_thread/thread/f57701ff851ae905 , W&H remains the best available (ie public domain) text.
 
 *What licence is the OEB under?*
 
-The OEB will be available under a [CC Attribution licence](http://creativecommons.org/licenses/by/3.0/us/), allowing the maximum reuse. There will be a request that altered versions be distributed under a different name.
+The OEB will be available under a "CC Attribution licence":http://creativecommons.org/licenses/by/3.0/us/ , allowing the maximum reuse. There will be a request that altered versions be distributed under a different name.
 
 *What variations will be available?*
 
