@@ -11,4 +11,4 @@ Currently available is a preview of the Gospel of Mark.
 
 We are actively seeking collaboration and corrections.
 
-Check out the [[FAQ]]
+Check out the [[faq]]
