@@ -1,0 +1,1 @@
+Welcome to the Open-English-Bible wiki!
