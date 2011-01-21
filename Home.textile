@@ -10,3 +10,5 @@ The OEB is being formed by editing the public domain Twentieth Century New Testa
 We are actively seeking collaboration and corrections: [[How to Help]]
 
 Check out the [[faq]]
+
+Links and resources go in [[Translating Resources]]
