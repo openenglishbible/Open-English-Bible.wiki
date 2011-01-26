@@ -7,6 +7,7 @@ This is a list of resources. Just because something is listed here doesn't mean 
 
 # Tools
 * [UQAM Vocab Profiler](http://www.lextutor.ca/vp/)
+* Corpora: [Google N-Gram](http://ngrams.googlelabs.com/), [Metafilter links to online corpora](http://www.metafilter.com/99869/Online-Corpora), [List of six important corpora](http://corpus.byu.edu/) which includes the [Corpus of Historical American English](http://corpus.byu.edu/coha/x.asp?w=1229&h=691) and the [Corpus of Contemporary American English](http://corpus.byu.edu/coca/x.asp?w=1229&h=691).
 
 # Lists
 * [English Versions at Bible Researcher](http://www.bible-researcher.com/versions.html)
