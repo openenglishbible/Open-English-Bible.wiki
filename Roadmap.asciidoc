@@ -1,6 +1,6 @@
 == Current Status ==
 
-The last release of the OEB, ‘2020.1’, contained all the New Testament books, the book of Psalms and a miscellaneous collection of the Old Testament, being Ruth and Esther, and all the Minor Prophets.
+The last release of the OEB, ‘2020.2’, contained all the New Testament books, the book of Psalms and a miscellaneous collection of the Old Testament, being Ruth, Esther and all the Minor Prophets.
 
 There are a number of other books which have initial drafts which aren't yet ready to release. Of these Genesis is the furthest along.
 
