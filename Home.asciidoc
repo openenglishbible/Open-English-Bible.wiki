@@ -11,8 +11,8 @@ The OEB is being formed by editing the public domain Twentieth Century New Testa
 
 * We are actively seeking collaboration and corrections: link:How-to-Help[How to Help]
 
-* Check out the link:FAQ
+* Check out the link:FAQ[FAQ]
 
-* Read the link:Translation-Guidelines[Translation Guidelines]
+* Read the link:Translation-Guidelines[Translation Guidelines] and the link:Roadmap[Roadmap]
 
 * Find (and contribute!) links and resources in link:Translation-Resources[Translation Resources]
