@@ -1,6 +1,6 @@
-= Translation Guidelines =
+_This (and the linked documents) for the main transldaitoin guidelines for the OEB. Please consult these when suggesting changes to the OEB text._
 
-. The Open English Bible project aims to create a translation of the Bible into formal but contemporary English which is completely free of copyright restrictions and available without cost for any purpose.
+. The Open English Bible project's mission is to create a translation of the Bible into formal but contemporary English which is completely free of copyright restrictions and available without cost for any purpose.
 
 . In general, the OEB aims:
 
