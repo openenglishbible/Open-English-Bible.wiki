@@ -15,4 +15,6 @@ The OEB is being formed by editing the public domain Twentieth Century New Testa
 
 * Read the link:Translation-Guidelines[Translation Guidelines] and the link:Roadmap[Roadmap]
 
+* Useful information: link:Project-Structure[Project Structure]
+
 * Find (and contribute!) links and resources in link:Translation-Resources[Translation Resources]
