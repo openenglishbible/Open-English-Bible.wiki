@@ -1,7 +1,12 @@
 Some key decisions are needed which then are used over multiple books and contexts. This page is a placeholder at the moment - more content coming soon.
 
-* Key terms
+[cols=2*,options=header]
+|===
+|Source
+|Translation (in USFM)
+|Note
 
-|Source|Translation (in USFM)|Note|
-|Tetragrammaton| =the \nd Lord\nd*= |Small caps LORD is used throughout the Hebrew Bible.|
+|Tetragrammaton
+|=the \nd Lord\nd*= 
+|Small caps LORD is used throughout the Hebrew Bible.|
 
