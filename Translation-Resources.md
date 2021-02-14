@@ -11,13 +11,19 @@ _These are the primary, normative, source language texts for the OEB_
 
 _The OEB does translate from scratch but starts from an existing public domain English language translation. The main ones are:_
 
+_New Testament_
+
 * [Twentieth Century New Testament (1904)](http://www.archive.org/details/twentiethcentury00newyiala)
-* [The Psalms in modern speech and rhythmical form](https://archive.org/details/psalmsinmodernsp00mcfa) by 
-by McFadyen, John Edgar, 1870-1933
-* [Isaiah in modern speech](https://archive.org/details/isaiahinmodernsp00mcfaiala) by 
-by McFadyen, John Edgar, 1870-1933
-* [The wisdom books (Job, Proverbs, Ecclesiastes); also Lamentations and the Song of Songs in modern speech and rhythmical form](https://archive.org/details/wisdombooksjobpr00mcfa) by 
-by McFadyen, John Edgar, 1870-1933
+
+_John Edgar McFadyen_
+
+* [The Psalms in modern speech and rhythmical form](https://archive.org/details/psalmsinmodernsp00mcfa)
+* [Isaiah in modern speech](https://archive.org/details/isaiahinmodernsp00mcfaiala)
+* [The wisdom books (Job, Proverbs, Ecclesiastes); also Lamentations and the Song of Songs in modern speech and rhythmical form](https://archive.org/details/wisdombooksjobpr00mcfa)
+
+_Charles Foster Kent_
+
+* [Shorter Bible](https://archive.org/details/shorterbible00kentuoft)
 
 
 
