@@ -8,6 +8,6 @@ This page lists our standard spelling, and shows USFM code.
 
 |color
 |colour
-|`[us:color|cth:colour]`
+|`[us:color\|cth:colour]`
 
 
