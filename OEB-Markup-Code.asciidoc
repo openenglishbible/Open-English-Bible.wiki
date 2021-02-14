@@ -2,4 +2,4 @@ The primary base of the Open English Bible is done in link:https://paratext.org/
 
 However the source material has a layer on top of this which allows for the encoding of variants, such as differing spellings.
 
-The structure of this is as per this example:  `[us:color\|cth:colour]`
+The structure of this is as per this example:  `[us:color|cth:colour]`
