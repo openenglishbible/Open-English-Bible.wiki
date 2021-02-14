@@ -1,9 +1,25 @@
 This is a list of resources. Just because something is listed here doesn't mean we agree with it or approve of it!
 
-# Sources
+# Underlying Primary Language Texts
+
+_These are the primary, normative, source language texts for the OEB_
+
+* [Wescott & Hort Greek New Testament](http://www.archive.org/details/newtestamentinth027928mbp), a high quality public domain critical text based primarily on Alexandrian text types, in particular Vaticanus and Sinaiticus. 
+* [Westminster Leningrad Codex](http://www.tanach.us), which is a public domain transcription of the [Codex Leningradensis](https://en.wikipedia.org/wiki/Leningrad_Codex)
+
+# Main English Sources
+
+_The OEB does translate from scratch but starts from an existing public domain English language translation. The main ones are:_
+
 * [Twentieth Century New Testament (1904)](http://www.archive.org/details/twentiethcentury00newyiala)
-* [Wescott & Hort Greek New Testament](http://www.archive.org/details/newtestamentinth027928mbp)
-* [JPS Tanakh (1917)](http://www.archive.org/details/holyscripturesac028077mbp)
+* [The Psalms in modern speech and rhythmical form](https://archive.org/details/psalmsinmodernsp00mcfa) by 
+by McFadyen, John Edgar, 1870-1933
+* [Isaiah in modern speech](https://archive.org/details/isaiahinmodernsp00mcfaiala) by 
+by McFadyen, John Edgar, 1870-1933
+* [The wisdom books (Job, Proverbs, Ecclesiastes); also Lamentations and the Song of Songs in modern speech and rhythmical form](https://archive.org/details/wisdombooksjobpr00mcfa) by 
+by McFadyen, John Edgar, 1870-1933
+
+
 
 # Greek Dictionaries
 
