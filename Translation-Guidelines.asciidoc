@@ -30,7 +30,9 @@ _This (and the linked documents) for the main transldaitoin guidelines for the O
 
 .. Walk a midline between translating Greek/Hebrew idioms into contemporary idioms or translating more literally, but prefer something which will communicate the meaning to someone who doesn't already know the passage's meaning. Don't be too current or trendy. The REB/NRSV is the aim not either Young's Literal or The Message, and prefer the REB to the NRSV.
 
-.. The OEB uses the following: Christ, baptize, Gehenna, Tartarus, link:Key-Terms[Key Terms].
+.. The OEB uses the following link:Key-Terms[Key Terms].
+
+.. The OEB uses the following link:Spelling[Spelling].
 
 .. The NRSV is the authoritative source for English language versions of proper names including personal and place names.
 
