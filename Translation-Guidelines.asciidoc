@@ -34,6 +34,8 @@ _This (and the linked documents) for the main transldaitoin guidelines for the O
 
 .. The OEB uses the following link:Spelling[Spelling].
 
+.. Since often we are starting from an old (Edwardian or earlier) English text, consider what is link:Old-Fashioned[Old Fashioned].
+
 .. The NRSV is the authoritative source for English language versions of proper names including personal and place names.
 
 .. Following Eric Blair's wise words, break any of these rules rather than say something outright barbarous.
