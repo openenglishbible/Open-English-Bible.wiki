@@ -26,6 +26,13 @@ _Charles Foster Kent_
 * [Shorter Bible](https://archive.org/details/shorterbible00kentuoft)
 
 
+***
+
+## Resources on other translations
+
+* [[HSCB/CSB]]
+
+
 
 ## Greek Dictionaries
 
