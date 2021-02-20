@@ -1,0 +1,8 @@
+_The licence of the Open English Bible was specifically chosen to allow for people to make the OEB their own - to republish, remix and reuse in accordance with their consciences and beliefs for their needs and the needs of their communities. Some of the people who have done this have let us know, and we have links below._
+
+* link:https://openenglishbible.org/publications/[Examples on the main website]
+
+## Audio
+
+* John Rigdon has created an audio version of the OEB, with some minor changes at link:http://www.logoslight.org/pmwiki.php?n=OEB.OpenEnglishBible[LogosLight.org]
+
