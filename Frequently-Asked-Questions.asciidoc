@@ -45,7 +45,11 @@ The link:https://net.bible.org/bible.php[NET Bible] is a great translation that 
 
 == How do I know the OEB is accurate and unbiased?
 
-Although all translators have opinions on the truth and meaning of the ancient documents which form the Bible, the intent of this revision of the TCNT is not to push any particular theological line but to provide a freely usable translation of an Alexandrian text-type based critical text in modern English. The link:https://github.com/openenglishbible/Open-English-Bible[GitHub account for the OEB] contains the original text of the Twentieth Century New Testament in USFM, (which can be checked against link:https://www.archive.org/details/twentiethcentury00newyiala[the pdf of the published edition on Archive.org]); it also contains a list of all of the changes made to that text. As can be seen from the article on the making of the TCNT mentioned above, the TCNT itself was the product of a wide range of translators of differing backgrounds and was not itself intended to push a particular theological point of view. Fundamentally the OEB is not an exercise in translation so much as editing. All changes are made transparently, and we endeavour to ensure that no new wording is added that is not attested to in at least one modern, scholarly, mainstream translation.
+Although all translators have opinions on the truth and meaning of the ancient documents which form the Bible, the intent of the OEB is not to push any particular theological line but to provide a freely usable translation of an Alexandrian text-type based critical text of the NT and the Masoretic Text in modern English. 
+
+For the New Testament, the link:https://github.com/openenglishbible/Open-English-Bible[GitHub account for the OEB] contains the original text of the Twentieth Century New Testament in USFM, (which can be checked against link:https://www.archive.org/details/twentiethcentury00newyiala[the pdf of the published edition on Archive.org]); it also contains a list of all of the changes made to that text. As can be seen from the article on the making of the TCNT mentioned above, the TCNT itself was the product of a wide range of translators of differing backgrounds and was not itself intended to push a particular theological point of view. 
+
+Fundamentally the OEB is not an exercise in translation so much as editing. All changes are made transparently, and we endeavour to ensure that no new wording is added that is not attested to in at least one modern, scholarly, mainstream translation.
 
 == Who is involved in this?
 
