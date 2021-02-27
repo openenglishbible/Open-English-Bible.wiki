@@ -24,6 +24,17 @@ _John Edgar McFadyen_
 _Charles Foster Kent_
 
 * [Shorter Bible](https://archive.org/details/shorterbible00kentuoft)
+* Student's Old Testament:
+  *  [Volume 1: Narratives Of The Beginnings Of Hebrew History,  From The Creation To The Establishment Of The Hebrew Kingdom](https://archive.org/details/TheStudentsOldTestamentV1)
+  *  [Volume 2: Israel's Historical And Biographical Narratives, From The Establishment Of The Hebrew Kingdom To The End Of The Maccabean Struggle](https://archive.org/details/TheStudentsOldTestamentV2)
+  *  [Volume 3:  The Sermons, Epistles And Apocalypses Of Israel's Prophets, From The Beginning Of The Assyrian Period To The End Of The Maccabean Struggle](https://archive.org/details/TheStudentsOldTestamentV3)
+  *  [Volume 4: Israel's Laws And Legal Precedents, From The Days Of Moses To The Closing Of The Legal Canon](https://archive.org/details/TheStudentsOldTestamentV4)
+  *  [The Songs, Hymns And Prayers Of The Old Testament](https://archive.org/details/TheStudentsOldTestamentV5)
+
+_Jewish Publication Society (1917)_
+
+* [At archive.org](https://archive.org/details/jps1917)
+* [At JPS](https://jps.org/download-the-tanakh-1917-translation/)
 
 
 ***
