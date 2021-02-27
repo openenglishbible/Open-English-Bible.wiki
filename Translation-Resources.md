@@ -41,6 +41,7 @@ _Jewish Publication Society (1917)_
 
 ## Resources on other translations
 
+* [[NEB/REB]]
 * [[HSCB/CSB]]
 
 
