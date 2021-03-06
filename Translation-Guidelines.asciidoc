@@ -28,7 +28,7 @@ _This (and the linked documents) for the main transldaitoin guidelines for the O
 
 ... the rendering which is simpler (i.e. shorter less complicated sentence structures, less use of passive voice etc). But don't turn poetry into an instruction manual!
 
-.. Walk a midline between translating Greek/Hebrew idioms into contemporary idioms or translating more literally, but prefer something which will communicate the meaning to someone who doesn't already know the passage's meaning. Don't be too current or trendy. The REB/NRSV is the aim not either Young's Literal or The Message, and prefer the REB to the NRSV.
+.. Walk a midline between translating Greek/Hebrew idioms into contemporary idioms or translating more literally, but prefer something which will communicate the meaning to someone who doesn't already know the passage's meaning. Don't be too current or trendy. The REB/NRSV is the aim not either Young's Literal or The Message, and prefer the REB to the NRSV. Some link:Suggested-Translations-for-Idioms[Suggested Translations for Idioms].
 
 .. The OEB uses the following link:Key-Terms[Key Terms].
 
