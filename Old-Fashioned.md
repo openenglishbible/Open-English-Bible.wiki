@@ -7,5 +7,7 @@ To make this mammoth project feasible, the OEB didn't start from scratch but fro
 | mine                    | mine eyes                           | my eyes               |
 | that (for people).      | sons that have escaped              | sons who have escaped |
 | alien                   |                                     | foreigner             |
+| he-goats                |                                     | male goats            |
+| she-goats               |                                     | female goats          |
 
 
