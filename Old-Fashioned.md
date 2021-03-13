@@ -10,3 +10,5 @@ To make this mammoth project feasible, the OEB didn't start from scratch but fro
 | he-goats                |                                     | male goats            |
 | she-goats               |                                     | female goats          |
 | even                    | A remnant shall return, even the remnant of Jacob, unto the mighty God. | Can mostly be removed |
+| shall                   | If you be obedient and willing, you shall taste the good of the land | will |
+| shall                   | you shall not...                    | must, ought, should |
