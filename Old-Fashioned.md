@@ -9,5 +9,4 @@ To make this mammoth project feasible, the OEB didn't start from scratch but fro
 | alien                   |                                     | foreigner             |
 | he-goats                |                                     | male goats            |
 | she-goats               |                                     | female goats          |
-
-
+| even                    | A remnant shall return, even the remnant of Jacob, unto the mighty God. | Can mostly be removed |
