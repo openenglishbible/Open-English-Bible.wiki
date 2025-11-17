@@ -10,4 +10,7 @@ Some key decisions are needed which then are used over multiple books and contex
 |`the \nd Lord\nd*`
 |Small caps LORD is used throughout the Hebrew Bible.
 
+|Fear of God
+|reverence for God
+|Despite long standing English language tradition, use 'reverence' instead of 'fear'
 
